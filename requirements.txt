@@ -1,1 +1,3 @@
 aiogram
+deep-translator
+langdetect
